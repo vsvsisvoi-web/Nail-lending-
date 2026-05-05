@@ -297,7 +297,6 @@
   </footer>
 
   <script>
-    // Smooth scroll for all anchor links
     document.querySelectorAll('a[href^="#"]').forEach(function(link) {
       link.addEventListener('click', function(e) {
         var target = document.querySelector(this.getAttribute('href'));
@@ -308,7 +307,6 @@
       });
     });
 
-    // Mobile nav toggle
     var toggle = document.querySelector('.nav-toggle');
     var navLinks = document.querySelector('.nav-links');
     if (toggle && navLinks) {

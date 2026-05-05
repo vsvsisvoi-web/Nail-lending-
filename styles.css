@@ -2,7 +2,6 @@
    NAIL STUDIO — Landing Page Styles
    ============================================================ */
 
-/* ---------- CSS Variables ---------- */
 :root {
   --clr-primary:    #c9a0a0;
   --clr-accent:     #e8c4b8;
@@ -25,7 +24,6 @@
   --px:    clamp(1rem, 5vw, 2.5rem);
 }
 
-/* ---------- Reset ---------- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
@@ -39,7 +37,6 @@ img, svg { display: block; max-width: 100%; }
 ul { list-style: none; }
 a { color: inherit; text-decoration: none; }
 
-/* ---------- Utilities ---------- */
 .container {
   max-width: var(--max-w);
   margin-inline: auto;
@@ -72,7 +69,6 @@ a { color: inherit; text-decoration: none; }
   margin-bottom: 3rem;
 }
 
-/* ---------- Buttons ---------- */
 .btn {
   display: inline-block;
   padding: 0.75rem 1.75rem;
@@ -123,9 +119,6 @@ a { color: inherit; text-decoration: none; }
 
 .btn-full { width: 100%; text-align: center; }
 
-/* ============================================================
-   HEADER
-   ============================================================ */
 .site-header {
   position: sticky;
   top: 0;
@@ -183,9 +176,6 @@ a { color: inherit; text-decoration: none; }
   color: var(--clr-dark);
 }
 
-/* ============================================================
-   HERO
-   ============================================================ */
 .hero {
   background: linear-gradient(135deg, #fdf8f6 0%, #f5ece8 60%, #edd5cc 100%);
   padding-block: clamp(4rem, 10vw, 7rem);
@@ -268,9 +258,6 @@ a { color: inherit; text-decoration: none; }
   color: rgba(44,44,44,0.45);
 }
 
-/* ============================================================
-   ABOUT
-   ============================================================ */
 .about {
   padding-block: clamp(4rem, 8vw, 6rem);
   background: var(--clr-white);
@@ -295,9 +282,7 @@ a { color: inherit; text-decoration: none; }
   box-shadow: var(--shadow);
 }
 
-.about-photo-frame svg {
-  width: 100%;
-}
+.about-photo-frame svg { width: 100%; }
 
 .about-stats {
   display: flex;
@@ -347,12 +332,8 @@ a { color: inherit; text-decoration: none; }
 .about-highlights li {
   font-size: 0.95rem;
   color: var(--clr-dark);
-  font-weight: 400;
 }
 
-/* ============================================================
-   COURSES
-   ============================================================ */
 .courses {
   padding-block: clamp(4rem, 8vw, 6rem);
   background: var(--clr-bg);
@@ -400,10 +381,7 @@ a { color: inherit; text-decoration: none; }
   border-radius: 50px;
 }
 
-.course-icon {
-  font-size: 2rem;
-  line-height: 1;
-}
+.course-icon { font-size: 2rem; line-height: 1; }
 
 .course-level {
   display: inline-block;
@@ -416,9 +394,9 @@ a { color: inherit; text-decoration: none; }
   width: fit-content;
 }
 
-.level-beginner   { background: #e8f5e9; color: #388e3c; }
+.level-beginner     { background: #e8f5e9; color: #388e3c; }
 .level-intermediate { background: #fff8e1; color: #f57f17; }
-.level-advanced   { background: #fce4ec; color: #c2185b; }
+.level-advanced     { background: #fce4ec; color: #c2185b; }
 
 .course-card h3 {
   font-family: var(--ff-heading);
@@ -468,9 +446,6 @@ a { color: inherit; text-decoration: none; }
   color: var(--clr-primary);
 }
 
-/* ============================================================
-   CONTACT
-   ============================================================ */
 .contact {
   padding-block: clamp(4rem, 8vw, 6rem);
   background: linear-gradient(135deg, #f5ece8 0%, #fdf8f6 100%);
@@ -509,10 +484,7 @@ a { color: inherit; text-decoration: none; }
 
 .contact-icon { font-size: 1.1rem; }
 
-.social-links {
-  display: flex;
-  gap: 0.75rem;
-}
+.social-links { display: flex; gap: 0.75rem; }
 
 .social-btn {
   width: 42px;
@@ -532,7 +504,6 @@ a { color: inherit; text-decoration: none; }
   color: var(--clr-white);
 }
 
-/* ---------- Form ---------- */
 .contact-form {
   background: var(--clr-white);
   border-radius: var(--radius);
@@ -604,9 +575,6 @@ a { color: inherit; text-decoration: none; }
   text-align: center;
 }
 
-/* ============================================================
-   FOOTER
-   ============================================================ */
 .site-footer {
   background: var(--clr-dark);
   padding-block: 2.5rem;
@@ -628,10 +596,7 @@ a { color: inherit; text-decoration: none; }
   color: rgba(255,255,255,0.45);
 }
 
-.footer-links {
-  display: flex;
-  gap: 1.5rem;
-}
+.footer-links { display: flex; gap: 1.5rem; }
 .footer-links a {
   font-size: 0.85rem;
   color: rgba(255,255,255,0.55);
@@ -640,45 +605,24 @@ a { color: inherit; text-decoration: none; }
 }
 .footer-links a:hover { color: var(--clr-accent); }
 
-/* ============================================================
-   RESPONSIVE
-   ============================================================ */
 @media (max-width: 1024px) {
-  .courses-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .about-grid {
-    grid-template-columns: 280px 1fr;
-    gap: 2.5rem;
-  }
+  .courses-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { grid-template-columns: 280px 1fr; gap: 2.5rem; }
 }
 
 @media (max-width: 768px) {
-  .hero-inner {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
+  .hero-inner { grid-template-columns: 1fr; text-align: center; }
   .hero-text h1 { font-size: 2.5rem; }
   .hero-tagline { margin-inline: auto; }
   .hero-photo { order: -1; }
   .photo-placeholder { width: 240px; height: 280px; }
 
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
+  .about-grid { grid-template-columns: 1fr; }
   .about-image { max-width: 320px; margin-inline: auto; }
 
-  .courses-grid {
-    grid-template-columns: 1fr;
-    max-width: 420px;
-    margin-inline: auto;
-  }
+  .courses-grid { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
 
-  .contact-inner {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
-
+  .contact-inner { grid-template-columns: 1fr; gap: 2.5rem; }
   .form-row { grid-template-columns: 1fr; }
 
   .nav-links {
@@ -694,21 +638,13 @@ a { color: inherit; text-decoration: none; }
     padding: 1rem var(--px);
   }
   .nav-links.open { display: flex; }
-  .nav-links a {
-    padding-block: 0.75rem;
-    border-bottom: 1px solid var(--clr-border);
-    display: block;
-  }
+  .nav-links a { padding-block: 0.75rem; border-bottom: 1px solid var(--clr-border); display: block; }
   .nav-links li:last-child a { border-bottom: none; }
 
   .nav-toggle { display: block; }
   .site-header { position: relative; }
 
-  .footer-inner {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-  }
+  .footer-inner { flex-direction: column; align-items: center; text-align: center; }
 }
 
 @media (max-width: 480px) {
